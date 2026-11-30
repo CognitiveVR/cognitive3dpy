@@ -3,7 +3,7 @@
 DO NOT EDIT MANUALLY. Regenerate with:
     uv run python scripts/sync_schema.py
 
-Source: slicer_fields.yaml (sha256:84402965b4de)
+Source: slicer_fields.yaml (sha256:bf3f75d93c3a)
 """
 
 from __future__ import annotations
@@ -141,6 +141,8 @@ SESSION_PROPERTY_TYPES: dict[str, pl.DataType] = {
     "c3d.geo.latitude": pl.Float64,
     "c3d.geo.longitude": pl.Float64,
     "c3d.geo.altitude": pl.Float64,
+    "c3d.geo.origin.latitude": pl.Float64,
+    "c3d.geo.origin.longitude": pl.Float64,
     "c3d.device.memory": pl.Float64,
     "c3d.device.memoryInMegabytes": pl.Float64,
     "c3d.device.memory_gb": pl.Float64,
@@ -148,6 +150,7 @@ SESSION_PROPERTY_TYPES: dict[str, pl.DataType] = {
     "c3d.device.os.sdk_int": pl.Float64,
     "c3d.device.screen.width": pl.Float64,
     "c3d.device.screen.height": pl.Float64,
+    "c3d.device.screen.smallestWidthInDensityIndependentPixels": pl.Float64,
     "c3d.device.gpu.vendor.id": pl.Float64,
     "c3d.app.xr.eyetexture.width": pl.Float64,
     "c3d.app.xr.eyetexture.height": pl.Float64,
@@ -257,6 +260,10 @@ SESSION_PROPERTY_TYPES: dict[str, pl.DataType] = {
     "c3d.hmd.RunningOnBattery": pl.Boolean,
     "c3d.roomscale": pl.Boolean,
     "c3d.device.feature.vr": pl.Boolean,
+    "c3d.device.feature.leanback": pl.Boolean,
+    "c3d.device.feature.watch": pl.Boolean,
+    "c3d.device.feature.automotive": pl.Boolean,
+    "c3d.device.feature.pc": pl.Boolean,
     "c3d.device.feature.xr": pl.Boolean,
     "c3d.device.feature.xr.spatial": pl.Boolean,
     "c3d.device.feature.xr.openxr": pl.Boolean,
