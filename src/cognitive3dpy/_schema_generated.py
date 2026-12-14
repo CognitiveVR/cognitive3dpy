@@ -3,7 +3,7 @@
 DO NOT EDIT MANUALLY. Regenerate with:
     uv run python scripts/sync_schema.py
 
-Source: slicer_fields.yaml (sha256:bf3f75d93c3a)
+Source: slicer_fields.yaml (sha256:5ddada22a5a4)
 """
 
 from __future__ import annotations
@@ -120,6 +120,7 @@ SESSION_PROPERTY_TYPES: dict[str, pl.DataType] = {
     "c3d.participant.oculusDisplayName": pl.Utf8,
     "c3d.participant.oculusUsername": pl.Utf8,
     "c3d.multiplayer.lobbyId": pl.Utf8,
+    "c3d.multiplayer.framework": pl.Utf8,
     "c3d.multiplayer.photonAppId": pl.Utf8,
     "c3d.multiplayer.photonPlayerId": pl.Utf8,
     "c3d.multiplayer.photonUserId": pl.Utf8,
@@ -271,6 +272,7 @@ SESSION_PROPERTY_TYPES: dict[str, pl.DataType] = {
     "c3d.device.feature.xr.input.hand_tracking": pl.Boolean,
     "c3d.device.feature.xr.input.eye_tracking": pl.Boolean,
     "c3d.device.audio_tracking.enabled": pl.Boolean,
+    "c3d.device.camera_stills.enabled": pl.Boolean,
     "c3d.handtracking.configured": pl.Boolean,
     "c3d.app.handtracking.declined": pl.Boolean,
     "c3d.app.handtracking.error": pl.Boolean,
